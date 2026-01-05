@@ -26,3 +26,4 @@ This repository documents my preparation for an MA in Computational Social Scien
 
 ## Progress Log
 Jan 5, 2026 — environment setup + repo structure + first commits.
+
